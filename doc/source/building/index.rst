@@ -158,6 +158,14 @@ your system.
     For detailed guidance, see `Use the Microsoft C++ toolset from the command line
     <https://learn.microsoft.com/en-us/cpp/build/building-on-the-command-line?view=msvc-170>`__.
 
+    When building from the Windows Command Prompt (``cmd``), switch to the
+    UTF-8 code page before invoking the build::
+
+        chcp 65001
+
+    Otherwise, Meson may fail to decode compiler output when detecting the
+    build environment.
+
     If you don't need ``f2py``, MSVC alone is sufficient. For Fortran compiler
     setup (needed for ``f2py``), see :ref:`F2PY and Windows <f2py-windows>`.
 
